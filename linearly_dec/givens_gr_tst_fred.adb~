@@ -1,0 +1,19 @@
+-- simple test: read of A matrix from a text file, QR decomposition and export results matrix to a texfile
+with Givens_QR;
+
+procedure Givens_QR_Test_Fred is
+   
+  MaxName      : CONSTANT Positive := 80;
+  SUBTYPE NameRange IS Positive RANGE 1..MaxName;   
+  
+  InFileName : String(NameRange):= (others => '#');
+  OutFileName : String(NameRange):= (others => '#');  
+  InNameLength: NameRange;
+  OutNameLength: NameRange;
+  
+begin
+   
+  
+  
+end
+  

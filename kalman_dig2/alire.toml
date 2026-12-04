@@ -1,0 +1,12 @@
+name = "kalman_dig2"
+description = "kalman discrete SISO-filter2"
+version = "0.1.0-dev"
+
+authors = ["Frederic Peugny"]
+maintainers = ["Frederic Peugny <frederic.peugny@gmail.com>"]
+maintainers-logins = ["tournesol59"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = ["automatique", "controls", "aleatoire", "rand-process"]
+
+executables = ["kalman_dig2"]

@@ -1,0 +1,10 @@
+project kalman_mainpgm is
+   for Source_Dirs use (".", "..\copy_lu_depository\");
+   for Source_Files use ("kalman_mainpgm.adb", 
+	   "cholesky_lu.ads", 
+	   "cholesky_lu.adb"
+	   "crout_lu.ads",
+	   "crout_lu.adb");
+   for Object_Dir use "obj";
+--   for Ada_Main_Program_Name use "kalman_mainpgm";  -- undefined attribute
+end kalman_mainpgm;
